@@ -1,4 +1,4 @@
-# SpiceHub Restaurant Order and Billing System
+# SpiceHub Restaurant Order and Billing System Using Python
 
 A small command-line restaurant ordering and billing application written in Python. It lets staff record a customer's order, calculate a bill with GST and eligible coupon discounts, award loyalty points, and append the order to a local report file.
 
